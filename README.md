@@ -33,11 +33,119 @@ Google 的 AI 攻势没有半点减弱的迹象。如果说前几天 Gemini 3 Pr
 
 
 <!-- SYNC:START -->
-## 自动同步案例库（多上游 GitHub 仓库）
+## 自动同步案例库（Awesome Nano Banana Pro — merged upstream cases）
 
-> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。
 
-**当前合计 941 条案例**（2026-12-20 13:17 (UTC+8) 更新）
+**当前合计 941 条案例**（2026-12-20 13:17 (UTC+8) 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+
+### 📚 案例速览（打开即看）
+
+### AI 当导演，搞怪组合随意同框（3）
+
+- AI 当导演，搞怪组合随意同框 / 二次元人物组合 — 来源 `saferman`
+- AI 当导演，搞怪组合随意同框 / 二次元单身狗的忧伤 — 来源 `saferman`
+- AI 当导演，搞怪组合随意同框 / 将十三个物品合并为一个图 — 来源 `saferman`
+
+### Baseline（620）
+
+- [疯狂动物城的大型毛绒角色帽子](https://x.com/kingofdairyque/status/1994745605621780533) — @kingofdairyque · 来源 `local`
+- [一张图片生成9个不同景别的镜头](https://x.com/songguoxiansen/status/1994783047825473774) — @songguoxiansen · 来源 `local`
+- [第一人称视角牵手照片](https://x.com/songguoxiansen/status/1994691557338013951) — @songguoxiansen · 来源 `local`
+- [MacBook Pro 笔记本电脑拆解](https://x.com/songguoxiansen/status/1994671420480356417) — @songguoxiansen · 来源 `local`
+- [黑白水墨画风格-孤舟蓑笠翁](https://x.com/songguoxiansen/status/1994949753524609418) — @songguoxiansen · 来源 `local`
+- [在人物周围添加糖果怪兽](https://x.com/AI_GIRL_DESIGN/status/1993243344932413597) — @AI_GIRL_DESIGN · 来源 `local`
+- [手绘美颜科普图](https://x.com/cnyzgkc/status/1994954677579125124) — @cnyzgkc · 来源 `local`
+- [对作品进行评价](https://x.com/SSSS_CRYPTOMAN/status/1994613956007039007) — @SSSS_CRYPTOMAN · 来源 `local`
+
+### Curated（252）
+
+- [Dramatic BW Introspective Portrait](https://bananaprompts.fun/prompt/dramatic-bw-introspective-portrait-kxxe0i) — 来源 `banana-prompts`
+- [2000s Cam Close-Up Portrait](https://bananaprompts.fun/prompt/2000s-cam-close-up-portrait-lqhiy6) — 来源 `banana-prompts`
+- [Side-Profile Studio Portrait](https://bananaprompts.fun/prompt/side-profile-studio-portrait-4vschp) — 来源 `banana-prompts`
+- [Moody Glass Portrait](https://bananaprompts.fun/prompt/moody-glass-portrait-jqze88) — 来源 `banana-prompts`
+- [Wong Kar-wai Taxi Portrait](https://bananaprompts.fun/prompt/wong-kar-wai-taxi-portrait-378uh6) — 来源 `banana-prompts`
+- [Cinematic Freckled Portrait](https://bananaprompts.fun/prompt/cinematic-freckled-portrait-vabjuq) — 来源 `banana-prompts`
+- [2026 Feminine Vision Board](https://bananaprompts.fun/prompt/2026-feminine-vision-board-nyucz9) — 来源 `banana-prompts`
+- [Dreamy Dramatic Portrait](https://bananaprompts.fun/prompt/dreamy-dramatic-portrait-_fgd3m) — 来源 `banana-prompts`
+
+### PPT/Slides（38）
+
+- Stylized architectural blueprint concept art — 2slides · 来源 `twoslides`
+- Modern Minimalist Christmas — 2slides · 来源 `twoslides`
+- Whiteboard data analysis sketch style — 2slides · 来源 `twoslides`
+- McKinsey data visualization infographics light blue — 2slides · 来源 `twoslides`
+- Dark data visualization dashboard style — 2slides · 来源 `twoslides`
+- 3D Impasto Micro-Landscape Poster: Oil Painting Pen Stroke on Xuan Paper — 2slides · 来源 `twoslides`
+- Retro Pop Grid High-Density Information Poster — 2slides · 来源 `twoslides`
+- Leonardo da Vinci–Inspired Vintage Manuscript Sketches — 2slides · 来源 `twoslides`
+
+### 一半真人，一半漫画（1）
+
+- 一半真人，一半漫画 — 来源 `saferman`
+
+### 个性化挂件（1）
+
+- 个性化挂件 / 任意图片转换为挂件 — 来源 `saferman`
+
+### 人物美化（4）
+
+- 人物美化 / 打光调整 — 来源 `saferman`
+- 人物美化 / 妆面分析 — 来源 `saferman`
+- 人物美化 / 换发型 — 来源 `saferman`
+- 人物美化 / 虚拟试妆 — 来源 `saferman`
+
+### 喝的饮品变成抱枕收（1）
+
+- 喝的饮品变成抱枕收 — 来源 `saferman`
+
+### 场景替换（3）
+
+- 场景替换 / 公众曲面屏内容替换 — 来源 `saferman`
+- 场景替换 / 易拉罐包装替换 — 来源 `saferman`
+- 场景替换 / 楼梯彩绘替换 — 来源 `saferman`
+
+### 场景标注（一秒拥有“AR眼镜”）（1）
+
+- 场景标注（一秒拥有“AR眼镜”） — 来源 `saferman`
+
+### 控制人物姿势（凹造型）（4）
+
+- 控制人物姿势（凹造型） / 表情模仿 — 来源 `saferman`
+- 控制人物姿势（凹造型） / 多人物一起凹造型 — 来源 `saferman`
+- 控制人物姿势（凹造型） / 人物摆汉字姿势 — 来源 `saferman`
+- 控制人物姿势（凹造型） / 模特凹造型 — 来源 `saferman`
+
+### 模特穿衣服（2）
+
+- 模特穿衣服 / 人物模特试衣 — 来源 `saferman`
+- 模特穿衣服 / 给手办穿衣服 — 来源 `saferman`
+
+### 神笔马良（线框图变真人实物）（2）
+
+- 神笔马良（线框图变真人实物） / 人物线框图变真人 — 来源 `saferman`
+- 神笔马良（线框图变真人实物） / 产品设计草图转实物 — 来源 `saferman`
+
+### 绘画过程（2）
+
+- 绘画过程 / 线稿图上色和分析 — 来源 `saferman`
+- 绘画过程 / 照片变插画和绘画过程 — 来源 `saferman`
+
+### 装修搞定（1）
+
+- 装修搞定 — 来源 `saferman`
+
+### 轻松定制你的专属手办（5）
+
+- 轻松定制你的专属手办 / 真人照片变手办模型 — 来源 `saferman`
+- 轻松定制你的专属手办 / 二次元图片变真人 — 来源 `saferman`
+- 轻松定制你的专属手办 / 绝美卡片设计 — 来源 `saferman`
+- 轻松定制你的专属手办 / 工艺手办快速生成 — 来源 `saferman`
+- 轻松定制你的专属手办 / 照片变娃娃 — 来源 `saferman`
+
+### 食谱玩法（1）
+
+- 食谱玩法 — 来源 `saferman`
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->
