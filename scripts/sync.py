@@ -522,7 +522,8 @@ def main():
             counts[sid]["full"] += 1
     out = {
         "name": "Awesome Nano Banana Pro — merged upstream cases",
-        "updated_at": time.strftime("%Y-%m-%d %H:%M (UTC+8)", time.gmtime(time.time() + 8 * 3600)),
+        "updated_at": (db.get("updated_at") if added == 0 and isinstance(db, dict) and db.get("updated_at")
+                        else time.strftime("%Y-%m-%d %H:%M (UTC+8)", time.gmtime(time.time() + 8 * 3600))),
         "count": len(existing),
         "source_counts": counts,
         "seen_keys": sorted(k for k in seen if k),
