@@ -35,117 +35,219 @@ Google 的 AI 攻势没有半点减弱的迹象。如果说前几天 Gemini 3 Pr
 <!-- SYNC:START -->
 ## 自动同步案例库（Awesome Nano Banana Pro — merged upstream cases）
 
-> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。
+> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。
 
 **当前合计 941 条案例**（2026-12-20 13:17 (UTC+8) 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
-### 📚 案例速览（打开即看）
-
-### AI 当导演，搞怪组合随意同框（3）
-
-- AI 当导演，搞怪组合随意同框 / 二次元人物组合 — 来源 `saferman`
-- AI 当导演，搞怪组合随意同框 / 二次元单身狗的忧伤 — 来源 `saferman`
-- AI 当导演，搞怪组合随意同框 / 将十三个物品合并为一个图 — 来源 `saferman`
-
-### Baseline（620）
-
-- [疯狂动物城的大型毛绒角色帽子](https://x.com/kingofdairyque/status/1994745605621780533) — @kingofdairyque · 来源 `local`
-- [一张图片生成9个不同景别的镜头](https://x.com/songguoxiansen/status/1994783047825473774) — @songguoxiansen · 来源 `local`
-- [第一人称视角牵手照片](https://x.com/songguoxiansen/status/1994691557338013951) — @songguoxiansen · 来源 `local`
-- [MacBook Pro 笔记本电脑拆解](https://x.com/songguoxiansen/status/1994671420480356417) — @songguoxiansen · 来源 `local`
-- [黑白水墨画风格-孤舟蓑笠翁](https://x.com/songguoxiansen/status/1994949753524609418) — @songguoxiansen · 来源 `local`
-- [在人物周围添加糖果怪兽](https://x.com/AI_GIRL_DESIGN/status/1993243344932413597) — @AI_GIRL_DESIGN · 来源 `local`
-- [手绘美颜科普图](https://x.com/cnyzgkc/status/1994954677579125124) — @cnyzgkc · 来源 `local`
-- [对作品进行评价](https://x.com/SSSS_CRYPTOMAN/status/1994613956007039007) — @SSSS_CRYPTOMAN · 来源 `local`
+### 🖼️ 图文案例速览（打开即看）
 
 ### Curated（252）
 
-- [Dramatic BW Introspective Portrait](https://bananaprompts.fun/prompt/dramatic-bw-introspective-portrait-kxxe0i) — 来源 `banana-prompts`
-- [2000s Cam Close-Up Portrait](https://bananaprompts.fun/prompt/2000s-cam-close-up-portrait-lqhiy6) — 来源 `banana-prompts`
-- [Side-Profile Studio Portrait](https://bananaprompts.fun/prompt/side-profile-studio-portrait-4vschp) — 来源 `banana-prompts`
-- [Moody Glass Portrait](https://bananaprompts.fun/prompt/moody-glass-portrait-jqze88) — 来源 `banana-prompts`
-- [Wong Kar-wai Taxi Portrait](https://bananaprompts.fun/prompt/wong-kar-wai-taxi-portrait-378uh6) — 来源 `banana-prompts`
-- [Cinematic Freckled Portrait](https://bananaprompts.fun/prompt/cinematic-freckled-portrait-vabjuq) — 来源 `banana-prompts`
-- [2026 Feminine Vision Board](https://bananaprompts.fun/prompt/2026-feminine-vision-board-nyucz9) — 来源 `banana-prompts`
-- [Dreamy Dramatic Portrait](https://bananaprompts.fun/prompt/dreamy-dramatic-portrait-_fgd3m) — 来源 `banana-prompts`
+**[ Dramatic BW Introspective Portrait ](https://bananaprompts.fun/prompt/dramatic-bw-introspective-portrait-kxxe0i)** · 来源 `banana-prompts`
 
-### PPT/Slides（38）
+<img src="https://cdn.bananaprompts.fun/prompts/uZ5hvWWlcRMo4xqRwNkcl.webp" width="240" alt="Dramatic BW Introspective Portrait" />
 
-- Stylized architectural blueprint concept art — 2slides · 来源 `twoslides`
-- Modern Minimalist Christmas — 2slides · 来源 `twoslides`
-- Whiteboard data analysis sketch style — 2slides · 来源 `twoslides`
-- McKinsey data visualization infographics light blue — 2slides · 来源 `twoslides`
-- Dark data visualization dashboard style — 2slides · 来源 `twoslides`
-- 3D Impasto Micro-Landscape Poster: Oil Painting Pen Stroke on Xuan Paper — 2slides · 来源 `twoslides`
-- Retro Pop Grid High-Density Information Poster — 2slides · 来源 `twoslides`
-- Leonardo da Vinci–Inspired Vintage Manuscript Sketches — 2slides · 来源 `twoslides`
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
 
-### 一半真人，一半漫画（1）
+```text
+A high-contrast black-and-white artistic portrait of me (use my image with 100% accurate facial details). I am seated on the floor in a dramatic, cinematic atmosphere, wearing an oversized dark coat that enhances a stylish and mysterious aura. The pose is introspective and expressive: one hand rests near my mouth while my head is turned slightly to the side, capturing a thoughtful mood. Sharp, moody window shadows fall across the wall behind me, creating a striking balance of light and darkness. 
 
-- 一半真人，一半漫画 — 来源 `saferman`
+The overall style is minimal, emotional, and cinematic blending elegance, mystery, and sophistication in a timeless black-and-white aesthetic. 
+4k Resolution, 9:16 ratio.
+```
 
-### 个性化挂件（1）
+</details>
 
-- 个性化挂件 / 任意图片转换为挂件 — 来源 `saferman`
+---
 
-### 人物美化（4）
+**[ 2000s Cam Close-Up Portrait ](https://bananaprompts.fun/prompt/2000s-cam-close-up-portrait-lqhiy6)** · 来源 `banana-prompts`
 
-- 人物美化 / 打光调整 — 来源 `saferman`
-- 人物美化 / 妆面分析 — 来源 `saferman`
-- 人物美化 / 换发型 — 来源 `saferman`
-- 人物美化 / 虚拟试妆 — 来源 `saferman`
+<img src="https://cdn.bananaprompts.fun/prompts/l-Q4FbPHax555YP3acZw2.webp" width="240" alt="2000s Cam Close-Up Portrait" />
 
-### 喝的饮品变成抱枕收（1）
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
 
-- 喝的饮品变成抱枕收 — 来源 `saferman`
+```text
+Create a compact 4:5 vertical close-up image showing a young woman using the exact facial features from the attached reference photo, with no changes. The image appears on the screen of a compact Canon-style digital camera, with the camera body visible around the preview, including buttons, dials, textured surface, FUNC/SET wheel, DISP button, and an “IMAGE STABILIZER” label. No text or logos inside the photo preview.On the screen, the woman is indoors at night, lit by a harsh built-in flash. Long dark hair falls across part of her face, lips slightly parted, candid expression. Background is a dim, cluttered kitchen, softly blurred. Early-2000s digital camera vibe with cool muted tones, strong flash contrast, subtle screen grain, and authentic display glow.
+```
 
-### 场景替换（3）
+</details>
 
-- 场景替换 / 公众曲面屏内容替换 — 来源 `saferman`
-- 场景替换 / 易拉罐包装替换 — 来源 `saferman`
-- 场景替换 / 楼梯彩绘替换 — 来源 `saferman`
+---
 
-### 场景标注（一秒拥有“AR眼镜”）（1）
+**[ Side-Profile Studio Portrait ](https://bananaprompts.fun/prompt/side-profile-studio-portrait-4vschp)** · 来源 `banana-prompts`
 
-- 场景标注（一秒拥有“AR眼镜”） — 来源 `saferman`
+<img src="https://cdn.bananaprompts.fun/prompts/vm49jPdgVvzaW5y2esxmk.webp" width="240" alt="Side-Profile Studio Portrait" />
 
-### 控制人物姿势（凹造型）（4）
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
 
-- 控制人物姿势（凹造型） / 表情模仿 — 来源 `saferman`
-- 控制人物姿势（凹造型） / 多人物一起凹造型 — 来源 `saferman`
-- 控制人物姿势（凹造型） / 人物摆汉字姿势 — 来源 `saferman`
-- 控制人物姿势（凹造型） / 模特凹造型 — 来源 `saferman`
+```text
+Hyper-realistic studio portrait of my face, side-profile view, facing left, wearing a black turtleneck, same hairstyle as reference. Low-key lighting with strong rim light outlining the face and hair, deep black background, dramatic contrast, cinematic mood. Sharp facial features, natural skin texture, subtle highlights on nose and lips, soft falloff shadows, professional studio photography, shallow depth of field, ultra-high detail, photorealistic, minimalist composition, moody and elegant atmosphere.
 
-### 模特穿衣服（2）
+Aspect ratio 9:16, high resolution, no text, no watermark.
+```
 
-- 模特穿衣服 / 人物模特试衣 — 来源 `saferman`
-- 模特穿衣服 / 给手办穿衣服 — 来源 `saferman`
+</details>
 
-### 神笔马良（线框图变真人实物）（2）
+---
 
-- 神笔马良（线框图变真人实物） / 人物线框图变真人 — 来源 `saferman`
-- 神笔马良（线框图变真人实物） / 产品设计草图转实物 — 来源 `saferman`
+**[ Moody Glass Portrait ](https://bananaprompts.fun/prompt/moody-glass-portrait-jqze88)** · 来源 `banana-prompts`
 
-### 绘画过程（2）
+<img src="https://cdn.bananaprompts.fun/prompts/QGRqNVrsDBJwBiWNpZqSF.webp" width="240" alt="Moody Glass Portrait" />
 
-- 绘画过程 / 线稿图上色和分析 — 来源 `saferman`
-- 绘画过程 / 照片变插画和绘画过程 — 来源 `saferman`
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
 
-### 装修搞定（1）
+```text
+Create a cinematic close-up portrait of a women use image for face reference seen through a reflective glass window. They have messy dark brown hair and ultra-realistic skin texture with visible pores and natural imperfections. One green-hazel eye is in sharp focus while the rest of the face softly fades into blur. Lighting is moody and low-key, with glowing yellow and orange bokeh lights reflecting across the glass in the foreground. Shot with an extremely shallow depth of field at f/1.2 to create an emotional, intimate feel, enhanced by subtle film grain and high-resolution detail.
+```
 
-- 装修搞定 — 来源 `saferman`
+</details>
 
-### 轻松定制你的专属手办（5）
+---
 
-- 轻松定制你的专属手办 / 真人照片变手办模型 — 来源 `saferman`
-- 轻松定制你的专属手办 / 二次元图片变真人 — 来源 `saferman`
-- 轻松定制你的专属手办 / 绝美卡片设计 — 来源 `saferman`
-- 轻松定制你的专属手办 / 工艺手办快速生成 — 来源 `saferman`
-- 轻松定制你的专属手办 / 照片变娃娃 — 来源 `saferman`
+**[ Wong Kar-wai Taxi Portrait ](https://bananaprompts.fun/prompt/wong-kar-wai-taxi-portrait-378uh6)** · 来源 `banana-prompts`
 
-### 食谱玩法（1）
+<img src="https://cdn.bananaprompts.fun/prompts/mZx_6OKgGL0VZ-nzruXp4.webp" width="240" alt="Wong Kar-wai Taxi Portrait" />
 
-- 食谱玩法 — 来源 `saferman`
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Wong Kar-wai Style Cinematic Portrait
+A photorealistic, cinematic portrait in the style of Wong Kar-wai, using the uploaded image as a face reference. Emphasize the jawline and neck to be sharp, almost sculptural, while maintaining the original facial features and identity.
+Pose: Sitting, head leaning against the window, hands resting on the edge, eyes gazing wistfully at the streetlights.
+Setting: Inside an old taxi with faded leather seats. 
+The window is fogged with rain, and streetlights are streak blurred in the background.
+Camera Angle: Shot from outside the window, with reflections layered over the face.
+Lighting: Red-green neon lights streaking across, causing the face to change color with the passing light.
+Attire: A slightly unbuttoned black shirt, wet hair.
+Image Tone: High red-green contrast, heavy film grain, pronounced motion blur, a soft glow around car lights.
+Mood: Lonely, isolated, a silent big city.
+```
+
+</details>
+
+---
+
+**[ Cinematic Freckled Portrait ](https://bananaprompts.fun/prompt/cinematic-freckled-portrait-vabjuq)** · 来源 `banana-prompts`
+
+<img src="https://cdn.bananaprompts.fun/prompts/od-30oHPs4qEMNt492Hr5.webp" width="240" alt="Cinematic Freckled Portrait" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Ultra-detailed cinematic close-up portrait of a young woman with soft freckles and natural skin texture, looking slightly upward with calm, thoughtful expression, blue eyes reflecting light, wavy brown hair softly framing her face. Vivid dynamic paint-like particles in glowing electric blue and fiery orange flow and swirl around her face, hair, neck, and shoulders like elemental energy, blending seamlessly with her skin. High contrast lighting, dramatic rim light, dark blurred background, shallow depth of field, hyper-realistic, ultra sharp focus, 8K, HDR, photorealistic, volumetric light, fine skin pores, natural makeup, no text, no watermark, no logo.
+```
+
+</details>
+
+---
+
+**[ 2026 Feminine Vision Board ](https://bananaprompts.fun/prompt/2026-feminine-vision-board-nyucz9)** · 来源 `banana-prompts`
+
+<img src="https://cdn.bananaprompts.fun/prompts/LRvS2ujspRC5qp09r4nxc.webp" width="240" alt="2026 Feminine Vision Board" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create a high-aesthetic 2026 vision board collage combining beautiful lifestyle photos with visible inspirational text and affirmations.
+Use the uploaded face image as the main character in several frames, preserving facial identity accurately.
+
+The vision board represents an ideal 2026 life: success, peace, love, confidence, freedom, abundance, and self-alignment.
+Editorial yet dreamy visuals, soft luxury lifestyle, intentional living.
+
+IMPORTANT:
+Text is a key element.
+Short phrases, affirmations, and words must be visibly integrated into the collage.
+Typography should feel aesthetic, handwritten, serif, or clean minimal fonts.
+Text should feel emotional, motivational, and personal — not corporate.
+
+Examples of text to include (can appear across different frames):
+“2026”
+“everything works out”
+“soft life, strong mind”
+“aligned”
+“chosen”
+“abundance”
+“calm success”
+“romanticize your life”
+“she believed herself”
+“slow mornings”
+“healthy, wealthy, loved”
+“this is my year”
+
+Scenes & visuals to include:
+
+- Portrait of the woman in soft natural light, calm confident expression, editorial but intimate.
+- Cozy morning scene: sunlight through curtains, coffee, notebook, peaceful atmosphere.
+- Career / purpose scene: working in a beautiful cafe or modern space, laptop open, focused calm energy.
+- Travel or freedom scene: window, balcony, city view, or open space, cinematic framing.
+- Love & connection: subtle romantic imagery (hands, closeness, warmth), tasteful and minimal.
+- Luxury details: coffee cups, jewelry, bags, flowers, neutral tones.
+- Self-care & health: walking, stretching, slow movement, wellness aesthetic.
+
+Visual style:
+Soft editorial lighting, neutral and warm color palette (beige, cream, taupe, warm whites),
+film look, subtle grain, gentle contrast, elegant composition.
+
+Text placement:
+Some text handwritten over images,
+some typed cleanly,
+some layered like a journal or scrapbook.
+Text should feel organic and emotionally intentional, not perfectly aligned.
+
+Mood & vibe:
+Manifestation energy, feminine calm power, romanticized life, clarity, confidence, peace.
+Beautiful photos first, meaningful words second — balanced and aesthetic.
+
+High realism, natural skin texture, not AI-looking.
+
+Aspect ratio: 16:9
+```
+
+</details>
+
+---
+
+**[ Dreamy Dramatic Portrait ](https://bananaprompts.fun/prompt/dreamy-dramatic-portrait-_fgd3m)** · 来源 `banana-prompts`
+
+<img src="https://cdn.bananaprompts.fun/prompts/eJH8AVEiG7LYYbY2gfMVJ.webp" width="240" alt="Dreamy Dramatic Portrait" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+A cinematic portrait of a person is sitting in soft dramatic lighting. The face is partly lit with warm golden sunlight coming from the side, creating deep shadows and a moody atmosphere. The expression is thoughtful and dreamy, with the hand resting near the face. The background is softly blurred and dark, emphasizing the subject's face. Film grain effect, vintage aesthetic, soft focus, cozy and artistic mood.
+```
+
+</details>
+
+---
+
+**[ Candid Cinematic Profile ](https://bananaprompts.fun/prompt/candid-cinematic-profile-yovzrt)** · 来源 `banana-prompts`
+
+<img src="https://cdn.bananaprompts.fun/prompts/Vj_fcDvi9DZSGfIkb2IjR.webp" width="240" alt="Candid Cinematic Profile" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+A moody, candid-style photograph of a young woman, created using the provided photo reference as a strict and non-negotiable source. Preserve the exact facial structure, proportions, skin texture, and all distinctive facial details with 100% accuracy. No changes to facial features or identity. The subject is shown in profile, wearing dark over-ear headphones and a light-colored knit sweater, looking to the right. A strong, warm golden side light illuminates the face, sculpting the features and creating deep, cinematic shadows. The foreground is partially obscured by large, out-of-focus geometric shadow shapes that naturally frame the subject, adding depth and visual tension. A soft, warm light bokeh appears in the upper right corner. The background remains dark, minimal, and indistinct, ensuring full focus on the face. The overall atmosphere is intimate, contemplative, and cinematic, with a natural, unposed photographic feel. Ultra-realistic, true-to-life lighting, no digital art look, no CGI, authentic photography aesthetic.
+```
+
+</details>
+
+---
+
+**[ 2026 Welcome Champagne Freeze ](https://bananaprompts.fun/prompt/2026-welcome-champagne-freeze-3autkp)** · 来源 `banana-prompts`
+
+<img src="https://cdn.bananaprompts.fun/prompts/azX67jgr9kxDBuw3oKYLv.webp" width="240" alt="2026 Welcome Champagne Freeze" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+A hyper-realistic 8K cinematic studio scene. A person, using an uploaded face as reference, pops a champagne bottle. The spray freezes mid-air forming “WELCOME 2026”. High-speed photography style lighting captures liquid motion and sparkle.
+```
+
+</details>
+
+---
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->

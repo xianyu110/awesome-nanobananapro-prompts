@@ -435,6 +435,18 @@ def write_index(db):
         f.write("\n".join(lines))
 
 
+def _md_escape(s):
+    return str(s).replace("\\", "\\\\").replace("[", "\\[").replace("]", "\\]")
+
+
+def _case_image(c):
+    for k in ("image", "thumbnail", "poster_url", "img", "image_url"):
+        v = c.get(k)
+        if isinstance(v, str) and v.startswith("http"):
+            return v
+    return None
+
+
 def _first_val(*vals):
     for v in vals:
         if v:
@@ -463,12 +475,19 @@ def _case_source(c):
 
 
 def update_readme(db):
-    """Refresh the auto-managed sync block: embed a browsable case preview (cases
-    directly visible on README open) while keeping the full-index link. Block
-    position in the README is preserved between markers."""
+    """Refresh the auto-managed sync block: embed a browsable, image+prompt
+    gallery (cases directly visible on README open) while keeping full-index
+    links. Images are remote URLs (no repo bytes); prompts use expandable
+    details blocks. Block position in the README is preserved."""
+    gallery_link = " 与 [GALLERY.md](GALLERY.md)" if os.path.exists(os.path.join(ROOT, "GALLERY.md")) else ""
     cases = db.get("cases", [])
+    # prefer image+prompt cases so the preview is truly visual; fall back to
+    # prompt cases if there are too few illustrated ones
+    pool = [c for c in cases if _case_image(c) and c.get("prompt")]
+    if len(pool) < 12:
+        pool = [c for c in cases if c.get("prompt")] or cases
     by_cat = {}
-    for c in cases:
+    for c in pool:
         by_cat.setdefault(c.get("category") or "其他案例", []).append(c)
 
     model = db.get("model")
@@ -477,39 +496,56 @@ def update_readme(db):
             model = REPO_MODEL
         except NameError:
             model = db.get("name") or "多上游 GitHub 仓库"
+
+    PER_CAT = 10
+    MAX_TOTAL = 30
     preview = []
     shown = 0
-    PER_CAT = 8
-    MAX_TOTAL = 60
-    for cat in sorted(by_cat):
+    for cat in sorted(by_cat, key=lambda k: -len(by_cat[k])):
         rows = by_cat[cat]
         block = ["### %s（%d）" % (cat, len(rows)), ""]
-        for c in rows[:PER_CAT]:
-            if shown >= MAX_TOTAL:
+        took = 0
+        for c in rows:
+            if took >= PER_CAT or shown >= MAX_TOTAL:
                 break
-            title = _case_title(c) or c.get("id")
+            title = _md_escape(_case_title(c) or c.get("id"))
             url = _case_url(c)
-            if url and isinstance(url, str) and url.startswith("http"):
-                line = "- [%s](%s)" % (title, url)
-            else:
-                line = "- %s" % title
             au = _case_author(c)
             src = _case_source(c)
             meta = []
             if au:
-                meta.append(str(au))
+                meta.append("@%s" % _md_escape(str(au)))
             if src:
                 meta.append("来源 `%s`" % src)
-            if c.get("mode") == "link-only":
-                meta.append("仅链接")
+            if url and isinstance(url, str) and url.startswith("http"):
+                head = "**[ %s ](%s)**" % (title, url)
+            else:
+                head = "**%s**" % title
             if meta:
-                line += " — " + " · ".join(meta)
-            block.append(line)
+                head += " · " + " · ".join(meta)
+            block.append(head)
+            block.append("")
+            img = _case_image(c)
+            if img:
+                block.append('<img src="%s" width="240" alt="%s" />' % (img, _md_escape(title)))
+                block.append("")
+            prompt = (c.get("prompt") or "").strip()
+            if prompt:
+                block.append("<details open><summary>📝 提示词（点击折叠/展开）</summary>")
+                block.append("")
+                block.append("```text")
+                block.append(prompt)
+                block.append("```")
+                block.append("")
+                block.append("</details>")
+                block.append("")
+            block.append("---")
+            block.append("")
+            took += 1
             shown += 1
-        block.append("")
         preview.extend(block)
         if shown >= MAX_TOTAL:
-            preview.append("> 以上为案例速览（每类最多 %d 条）。完整 **%d** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。" % (PER_CAT, len(cases)))
+            preview.append("> 以上为图文速览（每类最多 %d 条，共 %d 条）。完整 **%d** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)%s。" % (PER_CAT, shown, len(cases), gallery_link))
             preview.append("")
             break
 
@@ -517,12 +553,11 @@ def update_readme(db):
         SEC_START,
         "## 自动同步案例库（%s）" % model,
         "",
-        "> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。",
+        "> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。",
         "",
-        "**当前合计 %d 条案例**（%s 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。"
-        % (db["count"], db["updated_at"]),
+        "**当前合计 %d 条案例**（%s 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)%s，结构化数据见 `data/cases.json`。" % (db["count"], db["updated_at"], gallery_link),
         "",
-        "### 📚 案例速览（打开即看）",
+        "### 🖼️ 图文案例速览（打开即看）",
         "",
     ] + preview + [
         "同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。",
