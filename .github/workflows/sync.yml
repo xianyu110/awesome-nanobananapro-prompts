@@ -1,0 +1,47 @@
+name: Daily Sync Nano Banana Pro Cases
+
+on:
+  schedule:
+    - cron: "0 1 * * *" # 09:00 Beijing time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore source cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/sources
+          key: sources-${{ github.run_id }}
+          restore-keys: sources-
+
+      - name: Sync cases from upstream repos
+        run: python3 scripts/sync.py
+
+      - name: Commit and push if changed
+        run: |
+          git add -A data SYNCED_CASES.md README.md sources.yml scripts/sync.py
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          msg="$(cat .sync-summary 2>/dev/null || echo 'sync: update')"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "$msg"
+          git push

@@ -1,0 +1,43 @@
+# Source registry for awesome-nanobananapro-prompts
+# Public GitHub repos of Nano Banana Pro prompts, merged daily by GitHub Actions.
+# Local baseline: gpt4o-image-prompts-master/data/prompts.json (630 cases, already in this repo).
+
+- id: local
+  repo: xianyu110/awesome-nanobananapro-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: local
+  note: This repo's own 630-case baseline; no clone needed.
+
+- id: banana-prompts
+  repo: Banana-Prompts/awesome-nano-banana-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: banana_readme
+  note: README with ### case headings, ``` prompt blocks, preview image and detail link.
+
+- id: saferman
+  repo: Saferman/Nano-banana-awesome-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: saferman
+  note: examples/**/文案.md files with 【提示词】 sections.
+
+- id: twoslides
+  repo: 2slides/awesome-nano-banana-ppt-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: twoslides
+  note: prompts/<slug>/prompt.md with YAML frontmatter (title, tags, contributor).
+
+- id: looy
+  repo: loo-y/awesome-nano-banana-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: banana_readme
+  note: README with prompt code blocks.
