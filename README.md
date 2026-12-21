@@ -3,6 +3,10 @@
 <p align="center"><a href="https://linux.do" alt="LINUX DO"><img src="https://img.shields.io/badge/LINUX-DO-FFB003.svg?logo=data:image/svg%2bxml;base64,DQo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiPjxwYXRoIGQ9Ik00Ni44Mi0uMDU1aDYuMjVxMjMuOTY5IDIuMDYyIDM4IDIxLjQyNmM1LjI1OCA3LjY3NiA4LjIxNSAxNi4xNTYgOC44NzUgMjUuNDV2Ni4yNXEtMi4wNjQgMjMuOTY4LTIxLjQzIDM4LTExLjUxMiA3Ljg4NS0yNS40NDUgOC44NzRoLTYuMjVxLTIzLjk3LTIuMDY0LTM4LjAwNC0yMS40M1EuOTcxIDY3LjA1Ni0uMDU0IDUzLjE4di02LjQ3M0MxLjM2MiAzMC43ODEgOC41MDMgMTguMTQ4IDIxLjM3IDguODE3IDI5LjA0NyAzLjU2MiAzNy41MjcuNjA0IDQ2LjgyMS0uMDU2IiBzdHlsZT0ic3Ryb2tlOm5vbmU7ZmlsbC1ydWxlOmV2ZW5vZGQ7ZmlsbDojZWNlY2VjO2ZpbGwtb3BhY2l0eToxIi8+PHBhdGggZD0iTTQ3LjI2NiAyLjk1N3EyMi41My0uNjUgMzcuNzc3IDE1LjczOGE0OS43IDQ5LjcgMCAwIDEgNi44NjcgMTAuMTU3cS00MS45NjQuMjIyLTgzLjkzIDAgOS43NS0xOC42MTYgMzAuMDI0LTI0LjM4N2E2MSA2MSAwIDAgMSA5LjI2Mi0xLjUwOCIgc3R5bGU9InN0cm9rZTpub25lO2ZpbGwtcnVsZTpldmVub2RkO2ZpbGw6IzE5MTkxOTtmaWxsLW9wYWNpdHk6MSIvPjxwYXRoIGQ9Ik03Ljk4IDcwLjkyNmMyNy45NzctLjAzNSA1NS45NTQgMCA4My45My4xMTNRODMuNDI2IDg3LjQ3MyA2Ni4xMyA5NC4wODZxLTE4LjgxIDYuNTQ0LTM2LjgzMi0xLjg5OC0xNC4yMDMtNy4wOS0yMS4zMTctMjEuMjYyIiBzdHlsZT0ic3Ryb2tlOm5vbmU7ZmlsbC1ydWxlOmV2ZW5vZGQ7ZmlsbDojZjlhZjAwO2ZpbGwtb3BhY2l0eToxIi8+PC9zdmc+" alt="LINUX DO Community" height="22" /></a></p>
 
 
+<!-- SEO:NORCANVAS:START -->
+> 👉 **在线浏览 / 试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts) —— 按模型筛选、一键复制、直接生成。
+<!-- SEO:NORCANVAS:END -->
+
 [![English](https://img.shields.io/badge/lang-English-blue.svg)](README_EN.md) [![中文](https://img.shields.io/badge/lang-中文-red.svg)](README.md) [![GitHub stars](https://img.shields.io/github/stars/xianyu110/awesome-nanobananapro-prompts.svg?style=social&label=Star)](https://github.com/xianyu110/awesome-nanobananapro-prompts) [![GitHub forks](https://img.shields.io/github/forks/xianyu110/awesome-nanobananapro-prompts.svg?style=social&label=Fork)](https://github.com/xianyu110/awesome-nanobananapro-prompts)
 
 > 🎨 **想直接跑这些提示词？** 打开 **[GPT Image 2.5 在线生图](https://gptimage2.asia/zh?utm_source=github&utm_medium=readme&utm_campaign=nanobananapro&utm_content=banner)** —— 免费试一次、无需 API Key，支持 1K–4K 输出和参考图编辑。下方每个案例都附有「试试这个提示词」链接，点开即自动填好提示词（不同模型出图效果会有差异）。
@@ -46,7 +50,7 @@ Google 的 AI 攻势没有半点减弱的迹象。如果说前几天 Gemini 3 Pr
 
 ### Curated（252）
 
-**[ Dramatic BW Introspective Portrait ](https://bananaprompts.fun/prompt/dramatic-bw-introspective-portrait-kxxe0i)** · 来源 `banana-prompts`
+**[ Dramatic BW Introspective Portrait ](https://bananaprompts.fun/prompt/dramatic-bw-introspective-portrait-kxxe0i)**
 
 <img src="https://cdn.bananaprompts.fun/prompts/uZ5hvWWlcRMo4xqRwNkcl.webp" width="240" alt="Dramatic BW Introspective Portrait" />
 
@@ -63,7 +67,7 @@ The overall style is minimal, emotional, and cinematic blending elegance, myster
 
 ---
 
-**[ 2000s Cam Close-Up Portrait ](https://bananaprompts.fun/prompt/2000s-cam-close-up-portrait-lqhiy6)** · 来源 `banana-prompts`
+**[ 2000s Cam Close-Up Portrait ](https://bananaprompts.fun/prompt/2000s-cam-close-up-portrait-lqhiy6)**
 
 <img src="https://cdn.bananaprompts.fun/prompts/l-Q4FbPHax555YP3acZw2.webp" width="240" alt="2000s Cam Close-Up Portrait" />
 
@@ -77,7 +81,7 @@ Create a compact 4:5 vertical close-up image showing a young woman using the exa
 
 ---
 
-**[ Side-Profile Studio Portrait ](https://bananaprompts.fun/prompt/side-profile-studio-portrait-4vschp)** · 来源 `banana-prompts`
+**[ Side-Profile Studio Portrait ](https://bananaprompts.fun/prompt/side-profile-studio-portrait-4vschp)**
 
 <img src="https://cdn.bananaprompts.fun/prompts/vm49jPdgVvzaW5y2esxmk.webp" width="240" alt="Side-Profile Studio Portrait" />
 
@@ -93,7 +97,7 @@ Aspect ratio 9:16, high resolution, no text, no watermark.
 
 ---
 
-**[ Moody Glass Portrait ](https://bananaprompts.fun/prompt/moody-glass-portrait-jqze88)** · 来源 `banana-prompts`
+**[ Moody Glass Portrait ](https://bananaprompts.fun/prompt/moody-glass-portrait-jqze88)**
 
 <img src="https://cdn.bananaprompts.fun/prompts/QGRqNVrsDBJwBiWNpZqSF.webp" width="240" alt="Moody Glass Portrait" />
 
@@ -107,7 +111,7 @@ Create a cinematic close-up portrait of a women use image for face reference see
 
 ---
 
-**[ Wong Kar-wai Taxi Portrait ](https://bananaprompts.fun/prompt/wong-kar-wai-taxi-portrait-378uh6)** · 来源 `banana-prompts`
+**[ Wong Kar-wai Taxi Portrait ](https://bananaprompts.fun/prompt/wong-kar-wai-taxi-portrait-378uh6)**
 
 <img src="https://cdn.bananaprompts.fun/prompts/mZx_6OKgGL0VZ-nzruXp4.webp" width="240" alt="Wong Kar-wai Taxi Portrait" />
 
@@ -130,7 +134,7 @@ Mood: Lonely, isolated, a silent big city.
 
 ---
 
-**[ Cinematic Freckled Portrait ](https://bananaprompts.fun/prompt/cinematic-freckled-portrait-vabjuq)** · 来源 `banana-prompts`
+**[ Cinematic Freckled Portrait ](https://bananaprompts.fun/prompt/cinematic-freckled-portrait-vabjuq)**
 
 <img src="https://cdn.bananaprompts.fun/prompts/od-30oHPs4qEMNt492Hr5.webp" width="240" alt="Cinematic Freckled Portrait" />
 
@@ -144,7 +148,7 @@ Ultra-detailed cinematic close-up portrait of a young woman with soft freckles a
 
 ---
 
-**[ 2026 Feminine Vision Board ](https://bananaprompts.fun/prompt/2026-feminine-vision-board-nyucz9)** · 来源 `banana-prompts`
+**[ 2026 Feminine Vision Board ](https://bananaprompts.fun/prompt/2026-feminine-vision-board-nyucz9)**
 
 <img src="https://cdn.bananaprompts.fun/prompts/LRvS2ujspRC5qp09r4nxc.webp" width="240" alt="2026 Feminine Vision Board" />
 
@@ -210,7 +214,7 @@ Aspect ratio: 16:9
 
 ---
 
-**[ Dreamy Dramatic Portrait ](https://bananaprompts.fun/prompt/dreamy-dramatic-portrait-_fgd3m)** · 来源 `banana-prompts`
+**[ Dreamy Dramatic Portrait ](https://bananaprompts.fun/prompt/dreamy-dramatic-portrait-_fgd3m)**
 
 <img src="https://cdn.bananaprompts.fun/prompts/eJH8AVEiG7LYYbY2gfMVJ.webp" width="240" alt="Dreamy Dramatic Portrait" />
 
@@ -224,7 +228,7 @@ A cinematic portrait of a person is sitting in soft dramatic lighting. The face 
 
 ---
 
-**[ Candid Cinematic Profile ](https://bananaprompts.fun/prompt/candid-cinematic-profile-yovzrt)** · 来源 `banana-prompts`
+**[ Candid Cinematic Profile ](https://bananaprompts.fun/prompt/candid-cinematic-profile-yovzrt)**
 
 <img src="https://cdn.bananaprompts.fun/prompts/Vj_fcDvi9DZSGfIkb2IjR.webp" width="240" alt="Candid Cinematic Profile" />
 
@@ -238,7 +242,7 @@ A moody, candid-style photograph of a young woman, created using the provided ph
 
 ---
 
-**[ 2026 Welcome Champagne Freeze ](https://bananaprompts.fun/prompt/2026-welcome-champagne-freeze-3autkp)** · 来源 `banana-prompts`
+**[ 2026 Welcome Champagne Freeze ](https://bananaprompts.fun/prompt/2026-welcome-champagne-freeze-3autkp)**
 
 <img src="https://cdn.bananaprompts.fun/prompts/azX67jgr9kxDBuw3oKYLv.webp" width="240" alt="2026 Welcome Champagne Freeze" />
 

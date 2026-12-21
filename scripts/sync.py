@@ -511,12 +511,9 @@ def update_readme(db):
             title = _md_escape(_case_title(c) or c.get("id"))
             url = _case_url(c)
             au = _case_author(c)
-            src = _case_source(c)
             meta = []
             if au:
                 meta.append("@%s" % _md_escape(str(au)))
-            if src:
-                meta.append("来源 `%s`" % src)
             if url and isinstance(url, str) and url.startswith("http"):
                 head = "**[ %s ](%s)**" % (title, url)
             else:
