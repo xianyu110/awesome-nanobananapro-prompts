@@ -7,9 +7,18 @@
 > 👉 **在线浏览 / 试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts) —— 按模型筛选、一键复制、直接生成。
 <!-- SEO:NORCANVAS:END -->
 
+<!-- SEO:RELATED:START -->
+## 🔗 相关提示词库（xianyu110 系列）
+
+- 🎬 **视频 / 动效**：[Seedance 2.6](https://github.com/xianyu110/awesome-seedance-2.6-prompts) · [Seedance 2.5](https://github.com/xianyu110/awesome-seedance-2.5-prompts) · [Seedance 2.0](https://github.com/xianyu110/awesome-seedance-2.0-prompts) · [Muse Video 2](https://github.com/xianyu110/awesome-muse-video-2-prompts) · [MiniMax H3](https://github.com/xianyu110/awesome-minimax-h3-prompts) · [Claude Opus 5.5](https://github.com/xianyu110/awesome-claude-opus-5.5) · [Fable 5.5](https://github.com/xianyu110/awesome-fable-5.5)
+- 🖼️ **图像生成**：[GPT Image 2.6](https://github.com/xianyu110/awesome-gpt-images-2.6) · [GPT Image 2.5](https://github.com/xianyu110/awesome-gpt-image2.5) · [Nano Banana Pro](https://github.com/xianyu110/awesome-nanobananapro-prompts) · [Nano Banana 3](https://github.com/xianyu110/awesome-nano-banana-3-prompts)
+- 🌐 **在线试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts)
+<!-- SEO:RELATED:END -->
+
 [![English](https://img.shields.io/badge/lang-English-blue.svg)](README_EN.md) [![中文](https://img.shields.io/badge/lang-中文-red.svg)](README.md) [![GitHub stars](https://img.shields.io/github/stars/xianyu110/awesome-nanobananapro-prompts.svg?style=social&label=Star)](https://github.com/xianyu110/awesome-nanobananapro-prompts) [![GitHub forks](https://img.shields.io/github/forks/xianyu110/awesome-nanobananapro-prompts.svg?style=social&label=Fork)](https://github.com/xianyu110/awesome-nanobananapro-prompts)
 
-> 🎨 **想直接跑这些提示词？** 打开 **[GPT Image 2.5 在线生图](https://gptimage2.asia/zh?utm_source=github&utm_medium=readme&utm_campaign=nanobananapro&utm_content=banner)** —— 免费试一次、无需 API Key，支持 1K–4K 输出和参考图编辑。下方每个案例都附有「试试这个提示词」链接，点开即自动填好提示词（不同模型出图效果会有差异）。
+> 🎨 **想直接跑这些提示词？** 打开 **[Nor Canvas 提示词库](https://norcanvas.com/prompts)** —— 按模型筛选、一键复制、直接在无限画布生成（1K–8K、图层、透明 PNG）。下方每个案例都附有原帖与提示词。  
+> 旧入口：[gptimage2.asia 在线生图](https://gptimage2.asia/zh?utm_source=github&utm_medium=readme&utm_campaign=nanobananapro&utm_content=banner)
 >
 > 📘 **精选 50 个提示词详解**：[Nano Banana Pro 提示词教程合集](https://gptimage2.asia/zh/prompts/nano-banana-pro?utm_source=github&utm_medium=readme&utm_campaign=nbp_prompts) —— 每个案例都有完整提示词、示例图、作者署名和修改技巧，也可以[直接跳到下方列表](#-精选-50-例完整提示词与教程)。
 

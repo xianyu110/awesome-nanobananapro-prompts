@@ -1,0 +1,15 @@
+# Awesome Nano Banana Pro Prompts
+
+> Nano Banana Pro prompts, 900+ curated cases with images and gallery. Try prompts online on Nor Canvas: https://norcanvas.com/prompts
+
+## Key facts
+
+- Repository: https://github.com/xianyu110/awesome-nanobananapro-prompts
+- Online prompt library: https://norcanvas.com/prompts (clean link, no tracking params)
+- This repo is the open-source curation layer; Nor Canvas is the visual try-it layer.
+
+## Data
+
+- README.md: curated cases and links
+- SYNCED_CASES.md: full case index
+- data/: structured case database

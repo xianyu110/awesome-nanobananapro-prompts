@@ -7,9 +7,18 @@
 > 👉 **在线浏览 / 试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts) —— 按模型筛选、一键复制、直接生成。
 <!-- SEO:NORCANVAS:END -->
 
+<!-- SEO:RELATED:START -->
+## 🔗 相关提示词库（xianyu110 系列）
+
+- 🎬 **视频 / 动效**：[Seedance 2.6](https://github.com/xianyu110/awesome-seedance-2.6-prompts) · [Seedance 2.5](https://github.com/xianyu110/awesome-seedance-2.5-prompts) · [Seedance 2.0](https://github.com/xianyu110/awesome-seedance-2.0-prompts) · [Muse Video 2](https://github.com/xianyu110/awesome-muse-video-2-prompts) · [MiniMax H3](https://github.com/xianyu110/awesome-minimax-h3-prompts) · [Claude Opus 5.5](https://github.com/xianyu110/awesome-claude-opus-5.5) · [Fable 5.5](https://github.com/xianyu110/awesome-fable-5.5)
+- 🖼️ **图像生成**：[GPT Image 2.6](https://github.com/xianyu110/awesome-gpt-images-2.6) · [GPT Image 2.5](https://github.com/xianyu110/awesome-gpt-image2.5) · [Nano Banana Pro](https://github.com/xianyu110/awesome-nanobananapro-prompts) · [Nano Banana 3](https://github.com/xianyu110/awesome-nano-banana-3-prompts)
+- 🌐 **在线试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts)
+<!-- SEO:RELATED:END -->
+
 [![English](https://img.shields.io/badge/lang-English-blue.svg)](README_EN.md) [![Chinese](https://img.shields.io/badge/lang-中文-red.svg)](README.md) [![GitHub stars](https://img.shields.io/github/stars/xianyu110/awesome-nanobananapro-prompts.svg?style=social&label=Star)](https://github.com/xianyu110/awesome-nanobananapro-prompts) [![GitHub forks](https://img.shields.io/github/forks/xianyu110/awesome-nanobananapro-prompts.svg?style=social&label=Fork)](https://github.com/xianyu110/awesome-nanobananapro-prompts)
 
-> 🎨 **Want to run these prompts right now?** Open **[GPT Image 2.5 online](https://gptimage2.asia/?utm_source=github&utm_medium=readme&utm_campaign=nanobananapro_en&utm_content=banner)** — one free try, no API key needed, 1K–4K output and reference-image editing. Every case below has a "Try this prompt" link that opens the generator with the prompt pre-filled (results will differ between models).
+> 🎨 **Want to run these prompts right now?** Open **[Nor Canvas prompt library](https://norcanvas.com/prompts)** — filter by model, copy prompts in one click, and generate on an infinite canvas (1K–8K, layers, transparent PNG).  
+> Legacy entry: [gptimage2.asia](https://gptimage2.asia/?utm_source=github&utm_medium=readme&utm_campaign=nanobananapro_en&utm_content=banner)
 >
 > 📘 **50 prompts explained in depth:** [Nano Banana Pro prompt guides](https://gptimage2.asia/prompts/nano-banana-pro?utm_source=github&utm_medium=readme&utm_campaign=nbp_prompts) — each with the full prompt, example image, author credit and editing tips. [Jump to the list below](#-50-featured-cases-full-prompt--tips).
 
